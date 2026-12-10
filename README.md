@@ -1,17 +1,17 @@
-# 👋 ¡Hola! Soy Nicolás García
+# Soy Nicolás García
 
-🎓 **Técnico Universitario en Programación** (UTN) | 💻 **Desarrollador Full Stack Junior**
+**Técnico Universitario en Programación** (UTN) | 💻 **Desarrollador Full Stack**
 
 Soy un apasionado por la programación y el desarrollo de software. Me encanta aprender constantemente nuevas tecnologías y enfrentar desafíos que me permitan crecer como profesional. Tengo experiencia académica desarrollando proyectos utilizando **React**, **ASP.NET Core** y bases de datos relacionales **SQL**, y actualmente sigo perfeccionando mis habilidades para convertirme en un mejor desarrollador cada día.
 
 ---
 
-## 🚀 Sobre mí
+## Sobre mí
 
-- 📍 Vivo en Rosario, Santa Fe, Argentina.
-- 💼 Trabajando actualmente para la Dirección Informática Universitaria (UNR).
+- Vivo en Rosario, Santa Fe, Argentina.
+- Trabajando actualmente para la Dirección Informática Universitaria (UNR).
 
-## 📫 Contacto
+## Contacto
 
 <div>
   <a href="https://www.linkedin.com/in/nicolasmaximilianogarcia" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
