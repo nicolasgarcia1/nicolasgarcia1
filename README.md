@@ -1,6 +1,6 @@
 # Soy Nicolás García
 
-**Técnico Universitario en Programación** (UTN) | 💻 **Desarrollador Full Stack**
+**Técnico Universitario en Programación** (UTN) | **Desarrollador Full Stack**
 
 Soy un apasionado por la programación y el desarrollo de software. Me encanta aprender constantemente nuevas tecnologías y enfrentar desafíos que me permitan crecer como profesional. Tengo experiencia académica desarrollando proyectos utilizando **React**, **ASP.NET Core** y bases de datos relacionales **SQL**, y actualmente sigo perfeccionando mis habilidades para convertirme en un mejor desarrollador cada día.
 
